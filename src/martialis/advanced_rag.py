@@ -12,18 +12,21 @@ A question is answered in three steps:
 from __future__ import annotations
 
 import json
+import logging
 
 from pydantic import BaseModel
 
 from martialis import prompts
 from martialis.config import RetrievalSettings
-from martialis.errors import CypherError
+from martialis.errors import CypherError, GraphDatabaseError
 from martialis.graph import CypherGraph, describe_schema
 from martialis.llm import LLM
 from martialis.ontology import Ontology
 from martialis.retrieval import NONE, Retriever, render_facts, render_passages
 from martialis.schemas import Answer, Claim, CypherTrace, Evidence, OnStep, silent
 from martialis.store import Store
+
+logger = logging.getLogger(__name__)
 
 
 class _Cypher(BaseModel):
@@ -123,6 +126,12 @@ class AdvancedRAG:
         graph = self.store.graph()
         if not graph.relations:
             return traces
+        try:
+            database = self.cypher()
+        except GraphDatabaseError as error:
+            # The passages and the facts around the entities are still available.
+            logger.warning("%s. The answer does not use Cypher queries", error)
+            return [CypherTrace(query="", error=str(error))]
         schema = describe_schema(graph)
         for _ in range(self.settings.cypher_attempts):
             attempts = "\n".join(f"{t.query}\n  -> {t.error or 'no rows'}" for t in traces)
@@ -141,7 +150,7 @@ class AdvancedRAG:
                 break
             trace = CypherTrace(query=query)
             try:
-                trace.rows = self.cypher().query(query)
+                trace.rows = database.query(query)
             except CypherError as error:
                 trace.error = str(error)
             traces.append(trace)

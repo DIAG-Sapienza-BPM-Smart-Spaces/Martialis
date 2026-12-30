@@ -11,9 +11,7 @@ import threading
 from collections import defaultdict
 from typing import Any
 
-import ladybug
-
-from martialis.errors import CypherError
+from martialis.errors import CypherError, GraphDatabaseError
 from martialis.schemas import KnowledgeGraph, Relation
 
 MAX_ROWS = 100
@@ -102,7 +100,12 @@ class CypherGraph:
 
     def __init__(self, graph: KnowledgeGraph, timeout: float = 15.0) -> None:
         self._lock = threading.Lock()
-        self._database = ladybug.Database(":memory:", buffer_pool_size=256 * 1024 * 1024)
+        try:
+            import ladybug
+
+            self._database = ladybug.Database(":memory:", buffer_pool_size=256 * 1024 * 1024)
+        except (ImportError, OSError, RuntimeError) as error:
+            raise GraphDatabaseError(f"The graph database cannot start: {error}") from error
         self._connection = ladybug.Connection(self._database)
         self._load(graph)
         self._connection.set_query_timeout(int(timeout * 1000))

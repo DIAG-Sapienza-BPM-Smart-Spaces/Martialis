@@ -37,6 +37,8 @@ def test_page_and_status(client: TestClient) -> None:
         "fonts/newsreader.woff2",
     ):
         assert client.get(f"/{file}").status_code == 200
+    # Browsers refuse a module with another type.
+    assert client.get("/js/app.js").headers["content-type"].startswith("text/javascript")
     status = client.get("/api/status").json()
     assert status["documents"] == status["pending"] == 5 and status["ontology"] == 24
     assert "default-src 'self'" in client.get("/").headers["content-security-policy"]

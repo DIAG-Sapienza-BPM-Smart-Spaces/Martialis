@@ -172,7 +172,7 @@ function howFound(result) {
   return h("details", {}, h("summary", {}, "How it was found"),
     h("div", { class: "trace" },
       reasoning ? section("Reasoning", h("p", {}, reasoning)) : null,
-      cypher.map((c) => section("Query on the Knowledge Graph", h("pre", {}, c.query),
+      cypher.map((c) => section("Query on the Knowledge Graph", c.query ? h("pre", {}, c.query) : null,
         h("p", { class: "small soft" }, c.error || `${c.rows.length} rows`))),
       evidence.facts.length ? section(`Facts from the graph (${evidence.facts.length})`, h("pre", { class: "passage" }, evidence.facts.join("\n"))) : null,
       evidence.passages.length ? section("Passages", evidence.passages.map((p) => h("div", {},

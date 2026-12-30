@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import logging
+import mimetypes
 import os
 import queue
 import threading
@@ -35,6 +36,14 @@ from martialis.schemas import Task
 
 logger = logging.getLogger(__name__)
 WEB = Path(__file__).parent / "web"
+# On Windows the types come from the registry, where other programs may have changed them.
+for _suffix, _type in (
+    (".js", "text/javascript"),
+    (".css", "text/css"),
+    (".svg", "image/svg+xml"),
+    (".woff2", "font/woff2"),
+):
+    mimetypes.add_type(_type, _suffix)
 MAX_UPLOAD = 50 * 1024 * 1024
 
 

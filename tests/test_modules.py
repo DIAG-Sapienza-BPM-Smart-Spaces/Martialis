@@ -176,6 +176,19 @@ def test_wrong_queries_are_sent_back(store: Store) -> None:
     assert "Nope does not exist" in [c for c in llm.calls if c.name == "text2cypher"][1].user
 
 
+def test_answers_without_the_graph_database(store: Store, monkeypatch) -> None:
+    import ladybug
+
+    def broken(*_args, **_options):
+        raise RuntimeError("DLL load failed")
+
+    monkeypatch.setattr(ladybug, "Database", broken)
+    llm = ScriptedLLM(answer={"answer": "Acme"}, verify=GOOD)
+    answer = rag(store, llm).answer("Who is the supplier of Contract one?")
+    assert answer.verified and "DLL load failed" in answer.cypher[0].error
+    assert "Acme" in next(c for c in llm.calls if c.name == "answer").inputs["facts"]
+
+
 def test_evidence_never_mixes_two_subjects(store: Store) -> None:
     evidence = Retriever(store, HashingEmbedder(), {"Person"}).retrieve(
         "Supplier of contract ONE?", 5

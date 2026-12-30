@@ -27,7 +27,8 @@ classifiers = [
 dependencies = [
   "beautifulsoup4>=4.12",
   "fastapi>=0.115",
-  "ladybug>=0.24",
+  # From 0.19 the Windows packages need OpenSSL libraries that they do not include.
+  "ladybug>=0.18.3,<0.19",
   "numpy>=2.0",
   "openai>=2.0",
   "openpyxl>=3.1",

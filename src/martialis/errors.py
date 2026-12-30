@@ -21,5 +21,9 @@ class CypherError(MartialisError):
     """A Cypher query was refused or failed."""
 
 
+class GraphDatabaseError(MartialisError):
+    """The embedded graph database cannot start on this computer."""
+
+
 class OntologyError(MartialisError):
     """The ontology is missing or cannot be parsed."""
