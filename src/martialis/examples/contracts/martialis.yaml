@@ -1,0 +1,17 @@
+# Example that runs offline. The "demo" provider applies fixed rules and is not a language model:
+# it shows how the framework works, not how well. For real answers use the settings in the comments.
+
+domain:
+  description: commercial contracts of small and medium companies
+
+paths:
+  documents: documents
+  ontology: ontology
+
+llm:
+  provider: demo                      # openai
+  # model: gpt-6-luna
+
+embedding:
+  provider: hashing                   # openai
+  # model: text-embedding-3-small

@@ -1,0 +1,14 @@
+@prefix :   <https://diag-sapienza-bpm-smart-spaces.github.io/Martialis/contracts#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+# Minimum content of a contract summary. Read together with contract.ttl.
+
+:ContractShape a sh:NodeShape ;
+    sh:targetClass :Contract ;
+    sh:property [ sh:path :expiryDate ; sh:minCount 1 ; sh:message "The expiry date is missing" ] ;
+    sh:property [ sh:path :hasSupplier ; sh:minCount 1 ; sh:message "The supplier is missing" ] ;
+    sh:property [ sh:path :hasClient ; sh:minCount 1 ; sh:message "The client is missing" ] .
+
+:PenaltyShape a sh:NodeShape ;
+    sh:targetClass :Penalty ;
+    sh:property [ sh:path :amount ; sh:minCount 1 ; sh:message "The amount of the penalty is missing" ] .

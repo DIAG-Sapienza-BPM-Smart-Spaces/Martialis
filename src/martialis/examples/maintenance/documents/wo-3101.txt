@@ -1,0 +1,29 @@
+MAINTENANCE REPORT
+Synthetic document: every name and value is invented.
+
+Work order: WO-3101
+Machine: CNC milling machine M4
+Plant: Turin plant
+Intervention date: 14 January 2025
+Priority: High
+Downtime: 6 hours
+
+Summary:
+The operator heard a metallic noise during fast movements. The front bearing of the spindle was worn and was replaced. The machine was tested for one hour before restarting.
+
+Faults:
+- Worn spindle bearing | cause: insufficient lubrication
+
+Symptoms:
+- Metallic noise
+- Vibration above 7 mm/s
+
+Spare parts:
+- Bearing 7014 C | quantity: 2
+- Lithium grease | quantity: 1 cartridge
+
+Technicians:
+- Lukas Weber
+
+Next actions:
+- Check of the lubrication circuit | deadline: 28 January 2025

@@ -1,0 +1,56 @@
+@prefix :     <https://diag-sapienza-bpm-smart-spaces.github.io/Martialis/contracts#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+<https://diag-sapienza-bpm-smart-spaces.github.io/Martialis/contracts> a owl:Ontology ;
+    rdfs:label "Contract ontology (example)" ;
+    rdfs:comment "Content expected in the summary of a contract." .
+
+# Classes
+
+:Contract a owl:Class ; rdfs:comment "An agreement between two or more parties." .
+:Company a owl:Class ; rdfs:comment "A legal person." .
+:Supplier a owl:Class ; rdfs:subClassOf :Company ; rdfs:comment "The party that provides goods, services or premises." .
+:Client a owl:Class ; rdfs:subClassOf :Company ; rdfs:comment "The party that receives and pays." .
+:Law a owl:Class ; rdfs:comment "A legal system." .
+:Obligation a owl:Class ; rdfs:comment "Something that a party must do." .
+:PaymentTerm a owl:Class ; rdfs:comment "How the price is paid." .
+:Penalty a owl:Class ; rdfs:comment "A sanction for a breach of the contract." .
+:TerminationClause a owl:Class ; rdfs:comment "A way to end the contract early." .
+
+# Relations
+
+:hasSupplier a owl:ObjectProperty ; rdfs:domain :Contract ; rdfs:range :Supplier ;
+    rdfs:comment "Party that provides the goods or the service." .
+:hasClient a owl:ObjectProperty ; rdfs:domain :Contract ; rdfs:range :Client ;
+    rdfs:comment "Party that pays, also called customer or tenant." .
+:hasGoverningLaw a owl:ObjectProperty ; rdfs:domain :Contract ; rdfs:range :Law ;
+    rdfs:comment "Law that governs the contract." .
+:hasObligation a owl:ObjectProperty ; rdfs:domain :Contract ; rdfs:range :Obligation ;
+    rdfs:comment "What the parties must do." .
+:hasPaymentTerm a owl:ObjectProperty ; rdfs:domain :Contract ; rdfs:range :PaymentTerm ;
+    rdfs:comment "How and when payments are made." .
+:hasPenalty a owl:ObjectProperty ; rdfs:domain :Contract ; rdfs:range :Penalty ;
+    rdfs:comment "Fines and sanctions." .
+:hasTerminationClause a owl:ObjectProperty ; rdfs:domain :Contract ; rdfs:range :TerminationClause ;
+    rdfs:comment "How a party can terminate or withdraw." .
+
+# Attributes
+
+:contractType a owl:DatatypeProperty ; rdfs:domain :Contract ; rdfs:range xsd:string ;
+    rdfs:comment "Kind of agreement." .
+:signatureDate a owl:DatatypeProperty ; rdfs:domain :Contract ; rdfs:range xsd:string ;
+    rdfs:comment "Day on which it was signed." .
+:expiryDate a owl:DatatypeProperty ; rdfs:domain :Contract ; rdfs:range xsd:string ;
+    rdfs:comment "Day on which it ends or expires." .
+:contractValue a owl:DatatypeProperty ; rdfs:domain :Contract ; rdfs:range xsd:string ;
+    rdfs:comment "Total or periodic price." .
+:deadline a owl:DatatypeProperty ; rdfs:domain :Obligation ; rdfs:range xsd:string ;
+    rdfs:comment "Time limit of the obligation." .
+:due a owl:DatatypeProperty ; rdfs:domain :PaymentTerm ; rdfs:range xsd:string ;
+    rdfs:comment "Time limit of the payment." .
+:amount a owl:DatatypeProperty ; rdfs:domain :Penalty ; rdfs:range xsd:string ;
+    rdfs:comment "Size of the sanction." .
+:noticePeriod a owl:DatatypeProperty ; rdfs:domain :TerminationClause ; rdfs:range xsd:string ;
+    rdfs:comment "Notice to be given." .

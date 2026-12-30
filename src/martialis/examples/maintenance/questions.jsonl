@@ -1,0 +1,31 @@
+{"question": "Which machine does WO-3101 concern?", "expected_output": "CNC milling machine M4", "expected_items": ["CNC milling machine M4"]}
+{"question": "How long was the downtime in WO-3101?", "expected_output": "6 hours", "expected_items": ["6 hours"]}
+{"question": "What fault was found in WO-3101, and what caused it?", "expected_output": "Worn spindle bearing; insufficient lubrication", "expected_items": ["Worn spindle bearing", "insufficient lubrication"]}
+{"question": "Which spare parts were used in WO-3101?", "expected_output": "Bearing 7014 C; Lithium grease", "expected_items": ["Bearing 7014 C", "Lithium grease"]}
+{"question": "Who carried out the work in WO-3101?", "expected_output": "Lukas Weber", "expected_items": ["Lukas Weber"]}
+{"question": "What are the next actions after WO-3101?", "expected_output": "Check of the lubrication circuit", "expected_items": ["Check of the lubrication circuit"]}
+{"question": "Which machine does WO-3108 concern?", "expected_output": "Hydraulic press P2", "expected_items": ["Hydraulic press P2"]}
+{"question": "How long was the downtime in WO-3108?", "expected_output": "11 hours", "expected_items": ["11 hours"]}
+{"question": "What fault was found in WO-3108, and what caused it?", "expected_output": "Leaking cylinder seal; normal wear", "expected_items": ["Leaking cylinder seal", "normal wear"]}
+{"question": "Which spare parts were used in WO-3108?", "expected_output": "Seal kit 160 mm; Hydraulic oil ISO 46", "expected_items": ["Seal kit 160 mm", "Hydraulic oil ISO 46"]}
+{"question": "Who carried out the work in WO-3108?", "expected_output": "Lukas Weber; Amina Haddad", "expected_items": ["Lukas Weber", "Amina Haddad"]}
+{"question": "What are the next actions after WO-3108?", "expected_output": "Oil analysis", "expected_items": ["Oil analysis"]}
+{"question": "Which machine does WO-3120 concern?", "expected_output": "Conveyor belt T7", "expected_items": ["Conveyor belt T7"]}
+{"question": "How long was the downtime in WO-3120?", "expected_output": "2 hours", "expected_items": ["2 hours"]}
+{"question": "What fault was found in WO-3120, and what caused it?", "expected_output": "Belt misalignment; loose tensioning screw", "expected_items": ["Belt misalignment", "loose tensioning screw"]}
+{"question": "Which spare parts were used in WO-3120?", "expected_output": "None reported.", "expected_items": []}
+{"question": "Who carried out the work in WO-3120?", "expected_output": "Marta Kowalska", "expected_items": ["Marta Kowalska"]}
+{"question": "What are the next actions after WO-3120?", "expected_output": "Inspection of the rollers", "expected_items": ["Inspection of the rollers"]}
+{"question": "Which machine does WO-3127 concern?", "expected_output": "CNC milling machine M4", "expected_items": ["CNC milling machine M4"]}
+{"question": "How long was the downtime in WO-3127?", "expected_output": "4 hours", "expected_items": ["4 hours"]}
+{"question": "What fault was found in WO-3127, and what caused it?", "expected_output": "Blocked lubrication line; contaminated oil", "expected_items": ["Blocked lubrication line", "contaminated oil"]}
+{"question": "Which spare parts were used in WO-3127?", "expected_output": "Lubrication filter; Bearing 7014 C", "expected_items": ["Lubrication filter", "Bearing 7014 C"]}
+{"question": "Who carried out the work in WO-3127?", "expected_output": "Amina Haddad", "expected_items": ["Amina Haddad"]}
+{"question": "What are the next actions after WO-3127?", "expected_output": "Replacement of the oil in the whole circuit", "expected_items": ["Replacement of the oil in the whole circuit"]}
+{"question": "Which machine does WO-3133 concern?", "expected_output": "Welding robot R1", "expected_items": ["Welding robot R1"]}
+{"question": "How long was the downtime in WO-3133?", "expected_output": "1 hour", "expected_items": ["1 hour"]}
+{"question": "What fault was found in WO-3133, and what caused it?", "expected_output": "None reported.", "expected_items": []}
+{"question": "Which spare parts were used in WO-3133?", "expected_output": "Contact tip; Battery for encoder", "expected_items": ["Contact tip", "Battery for encoder"]}
+{"question": "Who carried out the work in WO-3133?", "expected_output": "Marta Kowalska", "expected_items": ["Marta Kowalska"]}
+{"question": "What are the next actions after WO-3133?", "expected_output": "Calibration of axis 6", "expected_items": ["Calibration of axis 6"]}
+{"question": "Which work orders concern the CNC milling machine M4?", "expected_output": "WO-3101; WO-3127", "expected_items": ["WO-3101", "WO-3127"]}

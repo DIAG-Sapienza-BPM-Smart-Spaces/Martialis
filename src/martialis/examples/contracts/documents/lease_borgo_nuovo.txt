@@ -1,0 +1,26 @@
+COMMERCIAL LEASE
+Synthetic document: every name and value is invented.
+
+Contract: CTR-2023-017
+Contract type: Commercial lease
+Signature date: 1 September 2023
+Expiry date: 31 August 2029
+Contract value: 7,200 EUR per month
+Supplier: Immobiliare Borgo Nuovo S.r.l.
+Client: Atelier Corvino S.r.l.
+Governing law: Italian law
+
+Summary:
+The lease concerns a workshop of 420 square metres with a loading bay. Extraordinary maintenance is paid by the owner, ordinary maintenance by the tenant.
+
+Obligations:
+- Insurance of the premises | deadline: before the start of the lease
+
+Payment terms:
+- Bank transfer | due: 5th day of each month
+
+Penalties:
+- Late payment | amount: legal interest increased by 2%
+
+Termination clauses:
+- Withdrawal of the tenant | notice period: 6 months

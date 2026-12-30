@@ -1,0 +1,27 @@
+MAINTENANCE REPORT
+Synthetic document: every name and value is invented.
+
+Work order: WO-3120
+Machine: Conveyor belt T7
+Plant: Verona plant
+Intervention date: 3 February 2025
+Priority: Medium
+Downtime: 2 hours
+
+Summary:
+The belt drifted to the left and touched the frame. It was aligned again and the tension was adjusted.
+
+Faults:
+- Belt misalignment | cause: loose tensioning screw
+
+Symptoms:
+- Belt drifting to the left
+
+Spare parts:
+- none
+
+Technicians:
+- Marta Kowalska
+
+Next actions:
+- Inspection of the rollers | deadline: 3 March 2025

@@ -1,0 +1,10 @@
+@prefix :   <https://diag-sapienza-bpm-smart-spaces.github.io/Martialis/maintenance#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+# Minimum content of a maintenance report. Read together with maintenance.ttl.
+
+:WorkOrderShape a sh:NodeShape ;
+    sh:targetClass :WorkOrder ;
+    sh:property [ sh:path :interventionDate ; sh:minCount 1 ; sh:message "The date of the intervention is missing" ] ;
+    sh:property [ sh:path :hasMachine ; sh:minCount 1 ; sh:message "The machine is missing" ] ;
+    sh:property [ sh:path :hasTechnician ; sh:minCount 1 ; sh:message "No technician is named" ] .

@@ -1,0 +1,30 @@
+MAINTENANCE REPORT
+Synthetic document: every name and value is invented.
+
+Work order: WO-3108
+Machine: Hydraulic press P2
+Plant: Turin plant
+Intervention date: 22 January 2025
+Priority: Critical
+Downtime: 11 hours
+
+Summary:
+The press lost pressure during the closing phase and was stopped immediately. A seal of the main cylinder was leaking.
+
+Faults:
+- Leaking cylinder seal | cause: normal wear
+
+Symptoms:
+- Pressure drop
+- Oil on the floor
+
+Spare parts:
+- Seal kit 160 mm | quantity: 1
+- Hydraulic oil ISO 46 | quantity: 40 litres
+
+Technicians:
+- Lukas Weber
+- Amina Haddad
+
+Next actions:
+- Oil analysis | deadline: 5 February 2025

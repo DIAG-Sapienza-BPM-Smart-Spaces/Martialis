@@ -1,0 +1,41 @@
+{"question": "Who is the supplier of CTR-2024-001?", "expected_output": "Officine Valmarina S.r.l.", "expected_items": ["Officine Valmarina S.r.l."]}
+{"question": "When does CTR-2024-001 expire?", "expected_output": "11 February 2026", "expected_items": ["11 February 2026"]}
+{"question": "What is the value of CTR-2024-001?", "expected_output": "480,000 EUR", "expected_items": ["480,000 EUR"]}
+{"question": "Which law governs CTR-2024-001?", "expected_output": "Italian law", "expected_items": ["Italian law"]}
+{"question": "Which penalties does CTR-2024-001 provide, and how much are they?", "expected_output": "Late delivery; Non-conforming batch; 0.5% of the order for each day; replacement at the supplier's expense", "expected_items": ["Late delivery", "Non-conforming batch", "0.5% of the order for each day", "replacement at the supplier's expense"]}
+{"question": "How much notice is needed to terminate CTR-2024-001?", "expected_output": "90 days", "expected_items": ["90 days"]}
+{"question": "Which obligations does CTR-2024-001 contain?", "expected_output": "Monthly delivery of pallets; Quality certificate for each batch", "expected_items": ["Monthly delivery of pallets", "Quality certificate for each batch"]}
+{"question": "When are payments due under CTR-2024-001?", "expected_output": "60 days from the invoice", "expected_items": ["60 days from the invoice"]}
+{"question": "Who is the supplier of CTR-2024-002?", "expected_output": "Teleria Cloud GmbH", "expected_items": ["Teleria Cloud GmbH"]}
+{"question": "When does CTR-2024-002 expire?", "expected_output": "3 March 2027", "expected_items": ["3 March 2027"]}
+{"question": "What is the value of CTR-2024-002?", "expected_output": "96,000 EUR per year", "expected_items": ["96,000 EUR per year"]}
+{"question": "Which law governs CTR-2024-002?", "expected_output": "German law", "expected_items": ["German law"]}
+{"question": "Which penalties does CTR-2024-002 provide, and how much are they?", "expected_output": "Availability below the agreed level; 10% of the monthly fee", "expected_items": ["Availability below the agreed level", "10% of the monthly fee"]}
+{"question": "How much notice is needed to terminate CTR-2024-002?", "expected_output": "6 months; 30 days", "expected_items": ["6 months", "30 days"]}
+{"question": "Which obligations does CTR-2024-002 contain?", "expected_output": "Monthly availability of 99.9%; Daily backup; Notification of security incidents", "expected_items": ["Monthly availability of 99.9%", "Daily backup", "Notification of security incidents"]}
+{"question": "When are payments due under CTR-2024-002?", "expected_output": "quarterly in advance", "expected_items": ["quarterly in advance"]}
+{"question": "Who is the supplier of CTR-2023-017?", "expected_output": "Immobiliare Borgo Nuovo S.r.l.", "expected_items": ["Immobiliare Borgo Nuovo S.r.l."]}
+{"question": "When does CTR-2023-017 expire?", "expected_output": "31 August 2029", "expected_items": ["31 August 2029"]}
+{"question": "What is the value of CTR-2023-017?", "expected_output": "7,200 EUR per month", "expected_items": ["7,200 EUR per month"]}
+{"question": "Which law governs CTR-2023-017?", "expected_output": "Italian law", "expected_items": ["Italian law"]}
+{"question": "Which penalties does CTR-2023-017 provide, and how much are they?", "expected_output": "Late payment; legal interest increased by 2%", "expected_items": ["Late payment", "legal interest increased by 2%"]}
+{"question": "How much notice is needed to terminate CTR-2023-017?", "expected_output": "6 months", "expected_items": ["6 months"]}
+{"question": "Which obligations does CTR-2023-017 contain?", "expected_output": "Insurance of the premises", "expected_items": ["Insurance of the premises"]}
+{"question": "When are payments due under CTR-2023-017?", "expected_output": "5th day of each month", "expected_items": ["5th day of each month"]}
+{"question": "Who is the supplier of CTR-2024-009?", "expected_output": "Studio Ferrante e Associati", "expected_items": ["Studio Ferrante e Associati"]}
+{"question": "When does CTR-2024-009 expire?", "expected_output": "19 November 2024", "expected_items": ["19 November 2024"]}
+{"question": "What is the value of CTR-2024-009?", "expected_output": "38,500 EUR", "expected_items": ["38,500 EUR"]}
+{"question": "Which law governs CTR-2024-009?", "expected_output": "Italian law", "expected_items": ["Italian law"]}
+{"question": "Which penalties does CTR-2024-009 provide, and how much are they?", "expected_output": "None reported.", "expected_items": []}
+{"question": "How much notice is needed to terminate CTR-2024-009?", "expected_output": "30 days", "expected_items": ["30 days"]}
+{"question": "Which obligations does CTR-2024-009 contain?", "expected_output": "Interim report; Final report", "expected_items": ["Interim report", "Final report"]}
+{"question": "When are payments due under CTR-2024-009?", "expected_output": "half at signature, half after the final report", "expected_items": ["half at signature, half after the final report"]}
+{"question": "Who is the supplier of CTR-2024-014?", "expected_output": "Meridia Trasporti S.r.l.", "expected_items": ["Meridia Trasporti S.r.l."]}
+{"question": "When does CTR-2024-014 expire?", "expected_output": "7 July 2025", "expected_items": ["7 July 2025"]}
+{"question": "What is the value of CTR-2024-014?", "expected_output": "up to 250,000 EUR", "expected_items": ["up to 250,000 EUR"]}
+{"question": "Which law governs CTR-2024-014?", "expected_output": "Italian law", "expected_items": ["Italian law"]}
+{"question": "Which penalties does CTR-2024-014 provide, and how much are they?", "expected_output": "Damaged goods; Missed collection; market value of the goods; 150 EUR", "expected_items": ["Damaged goods", "Missed collection", "market value of the goods", "150 EUR"]}
+{"question": "How much notice is needed to terminate CTR-2024-014?", "expected_output": "60 days", "expected_items": ["60 days"]}
+{"question": "Which obligations does CTR-2024-014 contain?", "expected_output": "Collection of the goods; Proof of delivery", "expected_items": ["Collection of the goods", "Proof of delivery"]}
+{"question": "When are payments due under CTR-2024-014?", "expected_output": "30 days from the end of the month", "expected_items": ["30 days from the end of the month"]}
+{"question": "Which contracts involve Norda Logistics S.p.A. as client?", "expected_output": "CTR-2024-001; CTR-2024-002", "expected_items": ["CTR-2024-001", "CTR-2024-002"]}

@@ -1,0 +1,51 @@
+@prefix :     <https://diag-sapienza-bpm-smart-spaces.github.io/Martialis/maintenance#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+<https://diag-sapienza-bpm-smart-spaces.github.io/Martialis/maintenance> a owl:Ontology ;
+    rdfs:label "Maintenance ontology (example)" ;
+    rdfs:comment "Content expected in the report of a maintenance intervention." .
+
+# Classes
+
+:WorkOrder a owl:Class ; rdfs:comment "A maintenance intervention." .
+:Machine a owl:Class ; rdfs:comment "The equipment on which the work was done." .
+:Plant a owl:Class ; rdfs:comment "The site where the machine is installed." .
+:Fault a owl:Class ; rdfs:comment "A defect found during the intervention." .
+:Symptom a owl:Class ; rdfs:comment "A sign that something was wrong." .
+:SparePart a owl:Class ; rdfs:comment "A component or material that was used." .
+:Technician a owl:Class ; rdfs:comment "A person who did the work." .
+:Action a owl:Class ; rdfs:comment "Something still to be done." .
+
+# Relations
+
+:hasMachine a owl:ObjectProperty ; rdfs:domain :WorkOrder ; rdfs:range :Machine ;
+    rdfs:comment "Equipment concerned." .
+:hasPlant a owl:ObjectProperty ; rdfs:domain :WorkOrder ; rdfs:range :Plant ;
+    rdfs:comment "Where it was done." .
+:hasFault a owl:ObjectProperty ; rdfs:domain :WorkOrder ; rdfs:range :Fault ;
+    rdfs:comment "Defect or problem found." .
+:hasSymptom a owl:ObjectProperty ; rdfs:domain :WorkOrder ; rdfs:range :Symptom ;
+    rdfs:comment "What was noticed before the repair." .
+:hasSparePart a owl:ObjectProperty ; rdfs:domain :WorkOrder ; rdfs:range :SparePart ;
+    rdfs:comment "Components and materials used." .
+:hasTechnician a owl:ObjectProperty ; rdfs:domain :WorkOrder ; rdfs:range :Technician ;
+    rdfs:comment "Person who carried out the work." .
+:hasNextAction a owl:ObjectProperty ; rdfs:domain :WorkOrder ; rdfs:range :Action ;
+    rdfs:comment "What remains to be done." .
+
+# Attributes
+
+:interventionDate a owl:DatatypeProperty ; rdfs:domain :WorkOrder ; rdfs:range xsd:string ;
+    rdfs:comment "Day of the intervention." .
+:priority a owl:DatatypeProperty ; rdfs:domain :WorkOrder ; rdfs:range xsd:string ;
+    rdfs:comment "Urgency of the intervention." .
+:downtime a owl:DatatypeProperty ; rdfs:domain :WorkOrder ; rdfs:range xsd:string ;
+    rdfs:comment "How long the machine was stopped." .
+:cause a owl:DatatypeProperty ; rdfs:domain :Fault ; rdfs:range xsd:string ;
+    rdfs:comment "What produced the fault." .
+:quantity a owl:DatatypeProperty ; rdfs:domain :SparePart ; rdfs:range xsd:string ;
+    rdfs:comment "How much was used." .
+:deadline a owl:DatatypeProperty ; rdfs:domain :Action ; rdfs:range xsd:string ;
+    rdfs:comment "Time limit of the action." .

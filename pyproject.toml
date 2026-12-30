@@ -1,0 +1,81 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "martialis"
+version = "1.0.0"
+description = "Open framework for Knowledge Graph-based Retrieval Augmented Generation, with ontology validation"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "src/martialis/web/fonts/LICENSE-*.txt"]
+requires-python = ">=3.11"
+authors = [
+  { name = "Edoardo Bianchini" },
+  { name = "Filippo Bianchini" },
+  { name = "Marco Calamo" },
+  { name = "Francesca De Luzi" },
+  { name = "Mattia Macrì" },
+  { name = "Massimo Mecella" },
+]
+keywords = ["knowledge graph", "rag", "llm", "ontology", "text2cypher", "shacl"]
+classifiers = [
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "beautifulsoup4>=4.12",
+  "fastapi>=0.115",
+  "ladybug>=0.24",
+  "numpy>=2.0",
+  "openai>=2.0",
+  "openpyxl>=3.1",
+  "pydantic>=2.9",
+  "pypdfium2>=4.30",
+  "pyshacl>=0.30",
+  "python-docx>=1.1",
+  "python-dotenv>=1.0",
+  "python-multipart>=0.0.18",
+  "python-pptx>=1.0",
+  "pyyaml>=6.0",
+  "rdflib>=7.1",
+  "rich>=13.9",
+  "typer>=0.15",
+  "uvicorn>=0.32",
+]
+
+[project.optional-dependencies]
+eval = ["deepeval>=4.0"]
+dev = ["build", "fpdf2", "httpx", "mypy", "pytest", "ruff", "types-PyYAML"]
+
+[project.scripts]
+martialis = "martialis.cli:app"
+
+[project.urls]
+Repository = "https://github.com/DIAG-Sapienza-BPM-Smart-Spaces/Martialis"
+Paper = "https://ceur-ws.org/Vol-4182/paper60.pdf"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/martialis"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE", "CITATION.cff"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4", "SIM", "RUF", "PTH"]
+ignore = ["E501", "RUF001", "RUF002", "RUF012", "B008"]
+
+[tool.mypy]
+packages = ["martialis"]
+mypy_path = "src"
+ignore_missing_imports = true
+check_untyped_defs = true

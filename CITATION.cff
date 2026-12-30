@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: MARTIALIS
+message: If you use this software, please cite the paper.
+type: software
+license: Apache-2.0
+repository-code: https://github.com/DIAG-Sapienza-BPM-Smart-Spaces/Martialis
+version: 1.0.0
+authors: &authors
+  - { family-names: Bianchini, given-names: Edoardo }
+  - { family-names: Bianchini, given-names: Filippo, orcid: "https://orcid.org/0009-0006-3278-9853" }
+  - { family-names: Calamo, given-names: Marco, orcid: "https://orcid.org/0009-0006-2602-9604" }
+  - { family-names: De Luzi, given-names: Francesca, orcid: "https://orcid.org/0000-0002-9896-2528" }
+  - { family-names: Macrì, given-names: Mattia, orcid: "https://orcid.org/0009-0004-7679-6153" }
+  - { family-names: Mecella, given-names: Massimo, orcid: "https://orcid.org/0000-0002-9730-8882" }
+preferred-citation:
+  type: conference-paper
+  title: "MARTIALIS: An Open Framework for Knowledge Graphs-based Retrieval Augmented Generation"
+  authors: *authors
+  collection-title: "Proceedings of the 33rd Symposium on Advanced Database Systems (SEBD 2025)"
+  publisher: { name: CEUR-WS.org }
+  volume: 4182
+  start: 105
+  end: 114
+  year: 2025
+  url: "https://ceur-ws.org/Vol-4182/paper60.pdf"

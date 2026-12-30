@@ -1,0 +1,28 @@
+MAINTENANCE REPORT
+Synthetic document: every name and value is invented.
+
+Work order: WO-3133
+Machine: Welding robot R1
+Plant: Verona plant
+Intervention date: 27 February 2025
+Priority: Low
+Downtime: 1 hour
+
+Summary:
+Scheduled maintenance after 5,000 hours of work. No fault was found.
+
+Faults:
+- none
+
+Symptoms:
+- none
+
+Spare parts:
+- Contact tip | quantity: 4
+- Battery for encoder | quantity: 1
+
+Technicians:
+- Marta Kowalska
+
+Next actions:
+- Calibration of axis 6 | deadline: 30 June 2025

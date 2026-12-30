@@ -1,0 +1,29 @@
+CLOUD SERVICES CONTRACT
+Synthetic document: every name and value is invented.
+
+Contract: CTR-2024-002
+Contract type: Cloud services
+Signature date: 4 March 2024
+Expiry date: 3 March 2027
+Contract value: 96,000 EUR per year
+Supplier: Teleria Cloud GmbH
+Client: Norda Logistics S.p.A.
+Governing law: German law
+
+Summary:
+Teleria hosts the warehouse management system of Norda Logistics in two data centres located in the European Union.
+
+Obligations:
+- Monthly availability of 99.9% | deadline: measured every month
+- Daily backup | deadline: every night
+- Notification of security incidents | deadline: within 24 hours
+
+Payment terms:
+- Direct debit | due: quarterly in advance
+
+Penalties:
+- Availability below the agreed level | amount: 10% of the monthly fee
+
+Termination clauses:
+- Termination for convenience | notice period: 6 months
+- Termination for breach | notice period: 30 days

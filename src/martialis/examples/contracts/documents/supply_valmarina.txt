@@ -1,0 +1,28 @@
+SUPPLY CONTRACT
+Synthetic document: every name and value is invented.
+
+Contract: CTR-2024-001
+Contract type: Supply of goods
+Signature date: 12 February 2024
+Expiry date: 11 February 2026
+Contract value: 480,000 EUR
+Supplier: Officine Valmarina S.r.l.
+Client: Norda Logistics S.p.A.
+Governing law: Italian law
+
+Summary:
+Officine Valmarina supplies reusable steel pallets to the three warehouses of Norda Logistics. Quantities are confirmed every quarter and may vary by up to fifteen per cent.
+
+Obligations:
+- Monthly delivery of pallets | deadline: 5th day of each month
+- Quality certificate for each batch | deadline: together with the delivery
+
+Payment terms:
+- Bank transfer | due: 60 days from the invoice
+
+Penalties:
+- Late delivery | amount: 0.5% of the order for each day
+- Non-conforming batch | amount: replacement at the supplier's expense
+
+Termination clauses:
+- Termination for convenience | notice period: 90 days

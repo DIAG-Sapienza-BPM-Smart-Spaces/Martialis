@@ -1,0 +1,28 @@
+MAINTENANCE REPORT
+Synthetic document: every name and value is invented.
+
+Work order: WO-3127
+Machine: CNC milling machine M4
+Plant: Turin plant
+Intervention date: 19 February 2025
+Priority: High
+Downtime: 4 hours
+
+Summary:
+The noise came back five weeks after the previous repair. The lubrication line was partly blocked, which explains the premature wear.
+
+Faults:
+- Blocked lubrication line | cause: contaminated oil
+
+Symptoms:
+- Metallic noise
+
+Spare parts:
+- Lubrication filter | quantity: 1
+- Bearing 7014 C | quantity: 1
+
+Technicians:
+- Amina Haddad
+
+Next actions:
+- Replacement of the oil in the whole circuit | deadline: 26 February 2025
