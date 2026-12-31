@@ -37,7 +37,12 @@ class FakeServer:
             def do_POST(self) -> None:
                 body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
                 outer.requests.append(
-                    {"path": self.path, "key": self.headers["Authorization"], **body}
+                    {
+                        "path": self.path,
+                        "key": self.headers["Authorization"],
+                        "encodings": self.headers["Accept-Encoding"],
+                        **body,
+                    }
                 )
                 refused = next((o for o in outer.refuse if o in body), None)
                 if refused:
@@ -130,6 +135,14 @@ def test_failures_are_explained(server: FakeServer) -> None:
 def test_thinking_is_removed(server: FakeServer) -> None:
     server.reply = lambda body: '<think>{"task": "wrong"}</think>{"task": "right"}'
     assert model(server).complete_json(CALL, Reply).task == "right"
+
+
+def test_brotli_is_never_requested(server: FakeServer) -> None:
+    """Old versions of the brotli package, common in Anaconda, cannot read the replies."""
+    model(server).complete(CALL)
+    options = EmbeddingSettings(provider="openai_compatible", model="e", base_url=server.url)
+    OpenAIEmbedder(options).embed(["text"])
+    assert [r["encodings"] for r in server.requests] == ["gzip, deflate"] * 2
 
 
 def test_embeddings_keep_the_order(server: FakeServer) -> None:

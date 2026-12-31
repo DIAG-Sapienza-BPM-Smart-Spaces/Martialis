@@ -101,12 +101,11 @@ class OpenAILLM(LLM):
     def __init__(self, settings: LLMSettings, client: openai.OpenAI | None = None) -> None:
         self.settings = settings
         self.name = settings.model
-        self.client = client or openai.OpenAI(
-            api_key=api_key(settings.api_key_env, settings.base_url),
-            # Always given: the SDK would otherwise read OPENAI_BASE_URL and send data elsewhere.
-            base_url=settings.base_url or "https://api.openai.com/v1",
-            timeout=settings.timeout,
-            max_retries=settings.max_retries,
+        self.client = client or connect(
+            api_key(settings.api_key_env, settings.base_url),
+            settings.base_url,
+            settings.timeout,
+            settings.max_retries,
         )
         self.options: dict[str, Any] = {
             name: value
@@ -177,6 +176,20 @@ def _reason(error: openai.OpenAIError) -> str:
     if isinstance(error, openai.APIConnectionError):
         return f"the server cannot be reached ({error.__cause__ or error})"
     return str(getattr(error, "message", error))
+
+
+def connect(key: str, base_url: str | None, timeout: float, max_retries: int) -> openai.OpenAI:
+    """Client for OpenAI or for a compatible server."""
+    return openai.OpenAI(
+        api_key=key,
+        # Always given: the SDK would otherwise read OPENAI_BASE_URL and send data elsewhere.
+        base_url=base_url or "https://api.openai.com/v1",
+        timeout=timeout,
+        max_retries=max_retries,
+        # Brotli would be used too if its package is installed, but old versions of it, such as
+        # those that come with Anaconda, make every request fail.
+        default_headers={"Accept-Encoding": "gzip, deflate"},
+    )
 
 
 def api_key(variable: str, base_url: str | None) -> str:

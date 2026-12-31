@@ -247,6 +247,9 @@ class Martialis:
                         )
                     except MartialisError as error:
                         report.failed[document_id] = str(error)
+                    except Exception as error:  # one document must not stop the others
+                        logger.exception("Unexpected error on %s", document_id)
+                        report.failed[document_id] = f"{type(error).__name__}: {error}"
                     if progress:
                         progress(document_id, done, len(pending))
             self.store.refresh()

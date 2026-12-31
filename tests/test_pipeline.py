@@ -67,6 +67,21 @@ def test_a_bad_file_does_not_stop_the_others(example: Example) -> None:
     assert len(report.added) == 5 and list(report.failed) == ["empty.txt"]
 
 
+def test_an_unexpected_error_does_not_stop_the_others(example: Example, monkeypatch) -> None:
+    m = example("contracts")
+    extract = m.extractor.extract
+
+    def fragile(document):
+        if document.id == "supply_valmarina.txt":
+            raise TypeError("surprise")
+        return extract(document)
+
+    monkeypatch.setattr(m.extractor, "extract", fragile)
+    report = m.build()
+    assert len(report.added) == 4
+    assert report.failed == {"supply_valmarina.txt": "TypeError: surprise"}
+
+
 def test_rebuild_uses_the_cache(tmp_path) -> None:
     config = create_project(tmp_path / "p")
     (tmp_path / "p/documents/a.txt").write_text("Acme sells pumps.")

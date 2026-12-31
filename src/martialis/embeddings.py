@@ -11,7 +11,7 @@ import openai
 
 from martialis.config import EmbeddingSettings
 from martialis.errors import ConfigError, LLMError
-from martialis.llm import _reason, api_key
+from martialis.llm import _reason, api_key, connect
 from martialis.naming import normalise
 
 
@@ -63,11 +63,8 @@ class OpenAIEmbedder(Embedder):
 
     def __init__(self, settings: EmbeddingSettings, client: openai.OpenAI | None = None) -> None:
         self.name = settings.model
-        self.client = client or openai.OpenAI(
-            api_key=api_key(settings.api_key_env, settings.base_url),
-            base_url=settings.base_url or "https://api.openai.com/v1",
-            timeout=120.0,
-            max_retries=5,
+        self.client = client or connect(
+            api_key(settings.api_key_env, settings.base_url), settings.base_url, 120.0, 5
         )
 
     def embed(self, texts: list[str]) -> np.ndarray:
